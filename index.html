@@ -1,33 +1,61 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Terms of Service | Sylphy Bot</title>
     <style>
-      /* center the text */
       body {
+        margin: 0;
+        padding: 40px 16px;
+        min-height: 100vh;
+        box-sizing: border-box;
         background: rgb(35,51,41);
         background: linear-gradient(130deg, rgba(35,51,41,1) 0%, rgba(53,111,62,1) 75%, rgba(99,212,113,1) 100%);
+        background-attachment: fixed;
         display: flex;
         justify-content: center;
-        align-items: center;
-        height: 2400px;
+        align-items: flex-start;
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      }
-
-      .container {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 100%;
+        line-height: 1.5;
+        color: #222;
       }
 
       .box {
         background-color: #fff;
         box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
-        padding: 20px;
+        padding: 20px 32px;
         border-radius: 20px;
         max-width: 750px;
         text-align: left;
+      }
+
+      h1 {
+        margin: 32px 0 8px;
+      }
+
+      h1:first-child {
+        margin-top: 8px;
+      }
+
+      h2 {
+        font-size: 1.15em;
+        margin: 24px 0 4px;
+      }
+
+      .updated {
+        color: #666;
+        margin-top: 0;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      code {
+        background: #eef2ef;
+        padding: 1px 5px;
+        border-radius: 4px;
       }
 
       /* style for the button container */
@@ -35,6 +63,7 @@
         display: flex;
         flex-direction: column;
         align-items: center;
+        margin-top: 40px;
       }
 
       /* style for the button */
@@ -56,82 +85,168 @@
         outline: none;
         box-shadow: 0px 5px 10px rgba(0,0,0,0.3);
       }
-      
+
       /* style for the button on hover */
       .button:hover {
         background-color: #333;
         color: #fff;
       }
-      
     </style>
   </head>
   <body>
     <div class="box">
       <h1>SYLPHY BOT TERMS OF SERVICE</h1>
+      <p class="updated">Last updated: December 7, 2026</p>
       <div class="content">
-        <p>The Sylphy Bot ("the Bot") is owned and operated by Tomenon ("We", "Us").</p>
-        <p>We reserve the right to terminate your use of the Sylphy Bot at any time and for any reason.</p>
-        <p>Reasons for termination of use include, but are not limited to:</p>
-        <p> 1. Using the Bot in ways that violate the Discord Terms of Service,</p>
-        <p> 2. Using the Bot in ways that violate the Karuta Bot rules,</p>
-        <p> 3. Automating interactions with the Bot, either with a bot or by self-botting,</p>
-        <p> 4. Causing intentional strain on the Bot to impede proper performance,</p>
-        <p> 5. Monetizing access to the Bot, and</p>
-        <p> 6. Intentionally uploading images that are graphic, obscene, or illegal to the Bot.</p>
-        <p>By using the Bot, inviting the Bot to your server, or using a server that the Bot have joined, 
-          you are indicating your acceptance of the Bot's Terms of Service. If you do not agree to be bound to the Bot's 
-          Terms of Service, you do not have permission to use the Bot.</p>
-        <p>The Sylphy Bot is not affiliated with Discord nor the Karuta Bot.</p>
-        <p>&nbsp;</p>
+        <p>Sylphy Bot ("the Bot") is owned and operated by Tomenon ("we", "us").</p>
+        <p>By using the Bot, inviting the Bot to your server, or using a server that the Bot has joined,
+          you agree to these Terms of Service and to the Privacy Policy below. If you do not agree to them,
+          you do not have permission to use the Bot.</p>
+        <p>Sylphy Bot is not affiliated with Discord or the Karuta bot.</p>
+
+        <h2>Rules</h2>
+        <p>We reserve the right to end your use of the Bot at any time and for any reason.
+          Reasons include, but are not limited to:</p>
+        <ol>
+          <li>Using the Bot in ways that violate Discord's Terms of Service or Community Guidelines;</li>
+          <li>Using the Bot in ways that violate the Karuta bot's rules;</li>
+          <li>Automating interactions with the Bot, whether with another bot, a self-bot, or a macro;</li>
+          <li>Deliberately straining the Bot or getting in the way of it working properly, such as by spamming commands;</li>
+          <li>Selling or otherwise monetizing access to the Bot;</li>
+          <li>Uploading images to the Bot that are graphic, obscene, or illegal.</li>
+        </ol>
+        <p>Before you convert your first image with <code>s!run</code>, the Bot shows these rules and asks
+          you to accept them. We may ask you to accept them again when they change.</p>
+
+        <h2>Bans</h2>
+        <p>We may ban any user from <code>s!run</code> at any time, for any reason or for no reason,
+          and without notice. Illegal uploads lead to a ban and are handled as described under
+          <a href="#retention">Image retention and deletion</a>.</p>
+
+        <h2>No guarantees</h2>
+        <p>The Bot is a free hobby project, provided as it is. It may be offline, under maintenance,
+          or changed at any time, and we do not guarantee that it will always work or that stored images
+          will always be available. Keep your own copy of anything you need.</p>
+
+        <h2>Changes to these terms</h2>
+        <p>We may update these terms from time to time. The date at the top of this page shows when
+          they last changed. Continuing to use the Bot after a change means you accept the updated terms.</p>
       </div>
+
       <h1>USAGE</h1>
       <div class="content">
-        <p>The purpose of the Sylphy Bot is to be an organized search tool and an image color palette adjustment tool for users of the Karuta Bot. 
-          All information provided by the Sylphy Bot is publicly accessible to users of the Karuta Bot. 
-          All information provided by the Sylphy Bot is for entertainment and informational purposes only.</p>
-        <p>The purpose of the Sylphy Bot's image color palette adjustment tool is to limit the color palette of a user-provided image to a predetermined set of 64 colors.</p>
-        <p>By agreeing to these Terms of Service, you are agreeing to use the information and data provided 
-          by the Sylphy Bot for its intended purposes only.</p>
-        <p>&nbsp;</p>
+        <p>Sylphy Bot is an organized search tool and an image color palette tool for users of the Karuta bot.</p>
+        <ul>
+          <li><strong>Sketch archive:</strong> when someone uses Karuta's <code>k!ci</code> command in a channel
+            the Bot can see, the Bot saves that card's sketch and details (only cards with at least 100 ink).
+            Anyone can browse the archive with <code>s!search</code> and see rankings with <code>s!stats</code>.</li>
+          <li><strong>Color conversion:</strong> <code>s!run</code> limits the colors of an image you provide
+            to the 64 colors available in the Karuta web studio. <code>s!references</code> (<code>s!refs</code>)
+            shows the images you have converted.</li>
+        </ul>
+        <p>The archive only contains information that the Karuta bot already shows to its users.
+          Everything the Bot provides is for entertainment and informational purposes only.
+          By agreeing to these terms, you agree to use the information and images the Bot provides
+          for these purposes only.</p>
       </div>
+
       <h1>PRIVACY POLICY</h1>
       <div class="content">
+        <p>This policy explains what data the Bot collects, how it is used, and how long it is kept.
+          It is part of the Terms of Service above.</p>
 
-        <p>By using the Bot, inviting the Bot to your server, using a server that the Bot have joined, or in 
-          some other way agreeing to the Sylphy Bot Terms of Service, you are also accepting this privacy policy and agreement. 
-          This privacy policy is written to outline the kind of data that the Bot collects and stores, and also how this data is used.</p>
-        <p>Data we collect:</p>
-        
-        <p>1. User ID: The identification number attached to all user accounts. User IDs are accessible to anyone with a 
-          Discord account, and can be seen after enabling Developer Mode in the Discord settings. The Sylphy Bot stores User IDs in order to 
-          identify the artists ("sketchers") of the images contained in the Sylphy Bot search library, and to retrieve the list of images previously
-          uploaded by a specific user. The Sylphy Bot collects sketchers' User IDs 
-          automatically from embedded messages sent by the Karuta Bot. The Sylphy Bot collects the image conversion tool's users' IDs from the users'
-          messages when the user issues a command to the Sylphy Bot.</p>
-        
-        <p>2. Message ID: The identification number attached to all Discord messages. Message IDs are accessible to anyone 
-          with a Discord account, and can be seen after enabling Developer Mode in the Discord settings. We store Message IDs for use in file names for the 
-          images sent by the Sylphy Bot. Using Message IDs in file names ensures no duplicate file name occurs.
+        <h2>Data we collect</h2>
+        <ol>
+          <li><strong>Karuta card data.</strong> From Karuta's card messages, the Bot reads and stores each card's
+            series, character, aliases, card code, print number, edition, ink, frame, the sketcher's Discord
+            user ID, and the sketch image. This data is only taken from the Karuta bot's messages, and it can
+            be viewed by anyone through <code>s!search</code> and <code>s!stats</code>.</li>
+          <li><strong>Commands.</strong> When you use a command, the Bot reads your message (or slash command)
+            to carry it out. It records your user ID and username, the command you typed, and the IDs of the
+            server, channel and message. These records are used to run the Bot, spot problems and prevent abuse.</li>
+          <li><strong>Image conversions.</strong> When you use <code>s!run</code>, the Bot stores the image you
+            uploaded and the converted result, along with the image size, the settings you chose, when you ran
+            it, and where (server, channel and message IDs). The result is posted in the channel where you ran
+            the command, and a copy is posted in a private channel for the Bot's staff. The Bot also remembers
+            your preferred quality and color space settings for next time.</li>
+          <li><strong>Moderation records.</strong> The Bot stores who has accepted the <code>s!run</code> rules
+            and when, bans (the reason, who issued the ban and when), its list of moderators, a text-only
+            record of moderator actions, such as deleting an image, and a block list of users whose data
+            was deleted at their request (see <a href="#deletion">Requesting deletion</a>).</li>
+        </ol>
+        <p>Discord IDs (user, server, channel and message IDs) are numbers that anyone with a Discord account
+          can see after turning on Developer Mode in Discord's settings. The Bot does not store your other
+          messages; it only acts on messages that start with its prefix, and on the Karuta bot's card messages.</p>
 
-        <p>3. Message Content and Embeds: The Sylphy Bot updates its library by reading "Card" data from Karuta Bot's embedded messages. 
-          The data read from these embedded messages includes "Series Names", "Character Names", "Character Aliases", "Card IDs", 
-          "Print Numbers", "Edition Numbers", "Card Ink", "Card Inkwells", "Sketcher IDs", "Frames", and the embedded messages' thumbnail images. 
-          This data is accessible to all verified users of the Karuta Bot. This data is only obtained from the Karuta Bot's messages. 
-          We analyze Message Content from the Sylphy Bot's users' messages to process text commands.
-          The Sylphy Bot accesses the images attached to user commands in order to analyze the image and reduce the color palette of the image.
-          The original image sent by the user and the resulting "converted" image are both stored by the Sylphy Bot.</p>
-        <p>We do not sell or share any collected data with any third parties.</p>
-        <p>&nbsp;</p>
+        <h2>Who can see it</h2>
+        <ul>
+          <li>Card data in the archive can be seen by anyone who uses the Bot.</li>
+          <li>Images you convert are stored at a web address, and anyone who has the link can open them.
+            Your converted images are listed in your own <code>s!refs</code> album.</li>
+          <li>The Bot's staff (the owner and moderators) can see every image uploaded to the Bot,
+            including images you have removed from your album, so that they can enforce the rules.</li>
+        </ul>
+
+        <h2>Where it is stored</h2>
+        <p>The Bot's database, logs, and a copy of all stored images are kept on a computer operated by the owner.
+          Images are hosted on Amazon Web Services (Amazon S3), and backups of the database and logs
+          (not images) are stored in a private Amazon S3 bucket.</p>
+
+        <h2>Sharing</h2>
+        <p>We do not sell any data. We do not share data with third parties, except with the services the Bot
+          runs on (Discord and Amazon Web Services), or when we report illegal content or are required to by law.</p>
       </div>
-      <h1>DATA DELETION</h1>
+
+      <h1 id="retention">IMAGE RETENTION AND DELETION</h1>
       <div class="content">
-        <p>Users may request at any time for us to remove their User ID or stored images by joining the support server linked in the Sylphy Bot's profile and contacting us. 
-          However, requested removal of a User ID will only make the User ID unviewable to any users; The User ID will bestored for any essential functions, such as to enforce bans or to prevent future data collection.</p>
-          <br>
-          <br>
+        <ul>
+          <li><strong>Images are kept until they are deleted.</strong> Images you have not removed do not
+            currently expire, but we do not promise to keep them. A moderator may delete any image at any time,
+            without warning, and deleting an image does not mean you are banned. We may also add limits in the
+            future, such as a maximum amount of storage or a maximum number of images per user. If we do, we
+            will update these terms.</li>
+          <li><strong>When you remove an image</strong> (with the Delete button on a result, or in
+            <code>s!refs</code>), it disappears from your album right away, and the result message is deleted if
+            you used the button on it. The image is then kept for <strong>30 days</strong> so the Bot's staff can
+            review it. After 30 days, the uploaded and converted images are permanently deleted from storage,
+            along with the result message and the staff channel copy. A text record of the conversion (its IDs,
+            date and settings, but not the images) is kept.</li>
+          <li><strong>When a moderator deletes an image</strong>, it is permanently deleted right away,
+            everywhere listed above.</li>
+          <li><strong>Illegal content</strong> is removed from public view right away and the uploader is banned.
+            Where the law requires it, a copy is kept in separate, private, encrypted storage that only the owner
+            can access, and reported to the appropriate authorities and to Discord.</li>
+          <li><strong>Logs</strong> of commands are kept for 30 days and then deleted. Daily backups of the
+            database and logs are kept in private storage for up to 100 days.</li>
+          <li><strong>Karuta card data</strong> in the archive is kept indefinitely.</li>
+        </ul>
+
+        <h2 id="deletion">Requesting deletion</h2>
+        <p>You can remove your own images at any time as described above. To have all of your data deleted,
+          ask in the support server linked below, or send a direct message to <strong>tomenon</strong> on Discord.
+          When we carry out a request:</p>
+        <ul>
+          <li>Every image you uploaded with <code>s!run</code>, and every converted result, is permanently deleted,
+            along with the Bot's messages that show them.</li>
+          <li>Your conversion records, saved settings, rules acceptance, and moderation records about you are deleted.</li>
+          <li>Log lines that mention your user ID are deleted.</li>
+          <li>Archive sketches credited to you stay in the archive, but your user ID is removed from them and they
+            are shown as "&lt;Blocked&gt;". Sketch posts the Bot has already made in Discord channels are not changed.</li>
+          <li>Your user ID is added to a block list, together with the date. Nothing else about you is kept.
+            While you are on the list, you can't use the Bot, and any of your sketches added to the archive
+            later are stored as "&lt;Blocked&gt;" instead of with your user ID. We keep this list to protect the
+            Bot and its users from abuse.</li>
+        </ul>
+        <p>If you are banned, the record of your ban is kept. Copies of illegal content, and the records needed
+          to find them, are kept for as long as the law requires. Backups made before your request may still
+          contain your data until they are deleted, within 100 days.</p>
+
+        <h2>Contact</h2>
+        <p>For questions about these terms or your data, contact Tomenon through the support server.</p>
+
         <div class="button-container">
-            <a href=https://discord.com/api/oauth2/authorize?client_id=1076175616036061194&permissions=117824&scope=bot%20applications.commands class="button">Add Sylphy Bot to Server</a>
-            <a href=https://discord.gg/ujuSAJeFDC class="button">Join Support Server</a>
+          <a href="https://discord.com/api/oauth2/authorize?client_id=1076175616036061194&permissions=117824&scope=bot%20applications.commands" class="button">Add Sylphy Bot to Server</a>
+          <a href="https://discord.gg/ujuSAJeFDC" class="button">Join Support Server</a>
         </div>
       </div>
     </div>
