@@ -96,7 +96,7 @@
   <body>
     <div class="box">
       <h1>SYLPHY BOT TERMS OF SERVICE</h1>
-      <p class="updated">Last updated: December 7, 2026</p>
+      <p class="updated">Last updated: December 9, 2026</p>
       <div class="content">
         <p>Sylphy Bot ("the Bot") is owned and operated by Tomenon ("we", "us").</p>
         <p>By using the Bot, inviting the Bot to your server, or using a server that the Bot has joined,
@@ -157,13 +157,14 @@
 
         <h2>Data we collect</h2>
         <ol>
-          <li><strong>Karuta card data.</strong> From Karuta's card messages, the Bot reads and stores each card's
+          <li><strong>Karuta card data.</strong> From the Karuta bot's "Card Details" messages, the Bot reads and stores each card's
             series, character, aliases, card code, print number, edition, ink, frame, the sketcher's Discord
             user ID, and the sketch image. This data is only taken from the Karuta bot's messages, and it can
             be viewed by anyone through <code>s!search</code> and <code>s!stats</code>.</li>
-          <li><strong>Commands.</strong> When you use a command, the Bot reads your message (or slash command)
-            to carry it out. It records your user ID and username, the command you typed, and the IDs of the
-            server, channel and message. These records are used to run the Bot, spot problems and prevent abuse.</li>
+          <li><strong>Commands.</strong> When you use one of the Bot's commands (those listed in
+            <code>s!help</code>), the Bot reads your message (or slash command) to carry it out. It records the
+            command message's content, your user ID and username, and the IDs of the server, channel and message.
+            These records are kept in the Bot's logs and used to run the Bot, spot problems and prevent abuse.</li>
           <li><strong>Image conversions.</strong> When you use <code>s!run</code>, the Bot stores the image you
             uploaded and the converted result, along with the image size, the settings you chose, when you ran
             it, and where (server, channel and message IDs). The result is posted in the channel where you ran
@@ -176,7 +177,7 @@
         </ol>
         <p>Discord IDs (user, server, channel and message IDs) are numbers that anyone with a Discord account
           can see after turning on Developer Mode in Discord's settings. The Bot does not store your other
-          messages; it only acts on messages that start with its prefix, and on the Karuta bot's card messages.</p>
+          messages; it only acts on its own commands, and on the Karuta bot's "Card Details" messages.</p>
 
         <h2>Who can see it</h2>
         <ul>
@@ -190,7 +191,8 @@
         <h2>Where it is stored</h2>
         <p>The Bot's database, logs, and a copy of all stored images are kept on a computer operated by the owner.
           Images are hosted on Amazon Web Services (Amazon S3), and backups of the database and logs
-          (not images) are stored in a private Amazon S3 bucket.</p>
+          (not images) are stored in a private Amazon S3 bucket. All data the Bot stores, both online and on the
+          owner's computer, is encrypted at rest.</p>
 
         <h2>Sharing</h2>
         <p>We do not sell any data. We do not share data with third parties, except with the services the Bot
@@ -223,8 +225,9 @@
 
         <h2 id="deletion">Requesting deletion</h2>
         <p>You can remove your own images at any time as described above. To have all of your data deleted,
-          ask in the support server linked below, or send a direct message to <strong>tomenon</strong> on Discord.
-          When we carry out a request:</p>
+          use the <code>s!deletemydata</code> command, ask in the support server linked below, or send a direct
+          message to <strong>tomenon</strong> on Discord. <strong>Having your data deleted blocks you from using
+          the Bot permanently.</strong> When we carry out a request:</p>
         <ul>
           <li>Every image you uploaded with <code>s!run</code>, and every converted result, is permanently deleted,
             along with the Bot's messages that show them.</li>
@@ -233,9 +236,9 @@
           <li>Archive sketches credited to you stay in the archive, but your user ID is removed from them and they
             are shown as "&lt;Blocked&gt;". Sketch posts the Bot has already made in Discord channels are not changed.</li>
           <li>Your user ID is added to a block list, together with the date. Nothing else about you is kept.
-            While you are on the list, you can't use the Bot, and any of your sketches added to the archive
-            later are stored as "&lt;Blocked&gt;" instead of with your user ID. We keep this list to protect the
-            Bot and its users from abuse.</li>
+            The block is permanent: you can't use the Bot again, and requests to be unblocked are not accepted.
+            Any of your sketches added to the archive later are stored as "&lt;Blocked&gt;" instead of with
+            your user ID. We keep this list to protect the Bot and its users from abuse.</li>
         </ul>
         <p>If you are banned, the record of your ban is kept. Copies of illegal content, and the records needed
           to find them, are kept for as long as the law requires. Backups made before your request may still
